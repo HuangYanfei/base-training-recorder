@@ -4,6 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>培训看板 · 一人一档</title>
+<script>
+  window.__WXB_VERS = "v3.4-1220b";
+  window.addEventListener("error", function (e) {
+    var d = document.getElementById("wxb-err");
+    if (!d) { d = document.createElement("div"); d.id = "wxb-err"; d.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;max-height:40%;overflow:auto;background:#fff1f0;color:#d4380d;border:1px solid #ffa39e;border-radius:8px;padding:10px;font:12px/1.5 monospace;z-index:9999;white-space:pre-wrap"; document.body.appendChild(d); }
+    d.textContent += "[error] " + (e.message || "") + " @ " + (e.filename || "") + ":" + (e.lineno || "") + "\n";
+  });
+  window.addEventListener("unhandledrejection", function (e) {
+    var r = e.reason || {}; var d = document.getElementById("wxb-err");
+    if (!d) { d = document.createElement("div"); d.id = "wxb-err"; d.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;max-height:40%;overflow:auto;background:#fff1f0;color:#d4380d;border:1px solid #ffa39e;border-radius:8px;padding:10px;font:12px/1.5 monospace;z-index:9999;white-space:pre-wrap"; document.body.appendChild(d); }
+    d.textContent += "[promise] " + ((r && (r.stack || r.message)) || String(r)).slice(0, 800) + "\n";
+  });
+</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f6f7; color: #1f2329; padding: 16px; font-size: 13px; }
@@ -26,6 +39,6 @@
 </head>
 <body>
 <div id="app"><div class="loading">初始化中…</div></div>
-<script src="./main.js"></script>
+<script src="./main-1220e.js?v=1220e"></script>
 </body>
 </html>
