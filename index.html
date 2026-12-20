@@ -4,11 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>培训记录生成器</title>
+    <script>
+      window.__WXB_VERS = "v3.4-1220b";
+      window.addEventListener("error", function (e) {
+        var d = document.getElementById("wxb-err");
+        if (!d) { d = document.createElement("div"); d.id = "wxb-err"; d.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;max-height:45%;overflow:auto;background:#fff1f0;color:#d4380d;border:1px solid #ffa39e;border-radius:8px;padding:10px;font:12px/1.5 monospace;z-index:99999;white-space:pre-wrap"; document.body.appendChild(d); }
+        d.textContent += "[error] " + (e.message || "") + " @ " + (e.filename || "") + ":" + (e.lineno || "") + "\n";
+      });
+      window.addEventListener("unhandledrejection", function (e) {
+        var r = e.reason || {}; var d = document.getElementById("wxb-err");
+        if (!d) { d = document.createElement("div"); d.id = "wxb-err"; d.style.cssText = "position:fixed;bottom:8px;left:8px;right:8px;max-height:45%;overflow:auto;background:#fff1f0;color:#d4380d;border:1px solid #ffa39e;border-radius:8px;padding:10px;font:12px/1.5 monospace;z-index:99999;white-space:pre-wrap"; document.body.appendChild(d); }
+        d.textContent += "[promise] " + ((r && (r.stack || r.message)) || String(r)).slice(0, 800) + "\n";
+      });
+    </script>
     <style>
       html, body, #root { height: 100%; margin: 0; }
       body { font-family: -apple-system, "Microsoft YaHei", system-ui, sans-serif; }
     </style>
-    <script type="module" crossorigin src="./assets/index-lMF09pQH.js"></script>
+    <script type="module" crossorigin src="./assets/index-CYx1o9oz.js"></script>
   </head>
   <body>
     <div id="root"></div>
